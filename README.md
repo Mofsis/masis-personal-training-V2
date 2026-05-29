@@ -1,0 +1,1 @@
+Plaats jouw logo en foto's in /public en vervang de placeholders.

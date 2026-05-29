@@ -1,0 +1,22 @@
+
+Real assets added to project:
+
+logo.png
+masis-hero.jpg
+masis-profile.jpg
+gym-1.jpg
+gym-2.jpg
+gym-3.jpg
+gym-4.jpg
+ropeflow.jpg
+pads.jpg
+chess.png
+
+Business address:
+H.J.E. Wenckebachweg 135 -1H
+1096 AM Amsterdam
+
+Next step for developer:
+Replace placeholder image references in App.jsx with files from /public/assets.
+Set OpenGraph image to /assets/logo.png.
+Connect Formspree or Resend backend.
